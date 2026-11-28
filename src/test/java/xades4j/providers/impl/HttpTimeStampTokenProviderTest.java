@@ -28,7 +28,7 @@ class HttpTimeStampTokenProviderTest
     void testGetTimeStampToken() throws Exception
     {
         byte[] tsDigestInput = "TestDigestInput".getBytes();
-        String digestAlgUri = MessageDigestAlgorithm.ALGO_ID_DIGEST_SHA1;
+        String digestAlgUri = MessageDigestAlgorithm.ALGO_ID_DIGEST_SHA256;
 
         HttpTimeStampTokenProvider instance = new HttpTimeStampTokenProvider(
                 new DefaultMessageDigestProvider(),
