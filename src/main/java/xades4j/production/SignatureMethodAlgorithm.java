@@ -17,9 +17,9 @@
 
 package xades4j.production;
 
+import org.jspecify.annotations.Nullable;
 import xades4j.algorithms.Algorithm;
 
-import javax.annotation.Nullable;
 import java.security.spec.AlgorithmParameterSpec;
 
 final class SignatureMethodAlgorithm extends Algorithm

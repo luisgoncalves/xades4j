@@ -20,11 +20,11 @@ import org.apache.xml.security.exceptions.XMLSecurityException;
 import org.apache.xml.security.keys.KeyInfo;
 import org.apache.xml.security.keys.content.X509Data;
 import org.apache.xml.security.keys.content.x509.XMLX509IssuerSerial;
+import org.jspecify.annotations.Nullable;
 import xades4j.properties.data.CertRef;
 import xades4j.providers.CertificateValidationException;
 import xades4j.providers.X500NameStyleProvider;
 
-import javax.annotation.Nullable;
 import java.security.cert.X509CertSelector;
 import java.security.cert.X509Certificate;
 import java.util.ArrayList;

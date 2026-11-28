@@ -11,7 +11,7 @@
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <maven.compiler.release>11</maven.compiler.release>
-        <bouncycastle.version>1.84</bouncycastle.version>
+        <bouncycastle.version>1.87</bouncycastle.version>
     </properties>
 
     <description>
@@ -58,12 +58,18 @@
 
     <dependencies>
 
-        <!-- NOTE check regularly:
-        it is an upgraded version of a guice dependency, remove it when guice is upgraded -->
+        <!-- Pinned transitive dependencies -->
+        <!-- Guice dependency, remove it when guice is upgraded -->
         <dependency>
             <groupId>com.google.guava</groupId>
             <artifactId>guava</artifactId>
-            <version>33.4.0-jre</version>
+            <version>33.8.0-jre</version>
+        </dependency>
+        <!-- xmlsec dependency, remove it when xmlsec is upgraded -->
+        <dependency>
+            <groupId>commons-codec</groupId>
+            <artifactId>commons-codec</artifactId>
+            <version>1.23.0</version>
         </dependency>
 
         <dependency>
