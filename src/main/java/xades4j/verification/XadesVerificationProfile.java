@@ -73,7 +73,7 @@ public final class XadesVerificationProfile
     {
         this.profileCore = new XadesProfileCore();
         this.acceptUnknownProperties = false;
-        this.secureValidation = false;
+        this.secureValidation = true;
         this.requireSigningCertificateProperty = true;
         withBinding(XadesVerifier.class, XadesVerifierImpl.class);
     }
@@ -252,6 +252,7 @@ public final class XadesVerificationProfile
      *      5. Ensures that Reference Ids are unique to help prevent signature wrapping attacks
      *      6. Forbids Reference URIs of type http or file
      *      7. Does not allow a RetrievalMethod to reference another RetrievalMethod
+     * This is true by default.
      */
     public XadesVerificationProfile withSecureValidation(boolean secureValidation)
     {

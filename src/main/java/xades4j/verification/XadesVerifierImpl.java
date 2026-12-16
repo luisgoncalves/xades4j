@@ -103,7 +103,7 @@ class XadesVerifierImpl implements XadesVerifier
         this.rawSigVerifiers = rawSigVerifiers;
         this.customSigVerifiers = customSigVerifiers;
         this.x500NameStyleProvider = x500NameStyleProvider;
-        this.secureValidation = false;
+        this.secureValidation = true;
         this.requireSigningCertificateProperty = true;
     }
 
